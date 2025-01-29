@@ -1,6 +1,5 @@
 # Grupo compuesto por:
 
-* Alvarez Iglesias, Ángel Luis	[UO17919@uniovi.es]
 * García Baldó, Manuel	[UO295497@uniovi.es]
 * Guerbartchouk Pérez, Nicolás	[UO293912@uniovi.es]
 * Jirout Cid, Alfredo	[UO288443@uniovi.es]
