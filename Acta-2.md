@@ -1,4 +1,5 @@
-# Acta 28-01-2025
+# Acta 04-02-2025
+Hora del acta: 14:20
 ### Antecedente importante 
 El Alumno Ángel Luis causa baja oficial del equipo al haber aprobado la asignatura.
 
@@ -13,8 +14,9 @@ El Alumno Ángel Luis causa baja oficial del equipo al haber aprobado la asignat
 * Se prueba la funcionalidad básica, comprobando que inicialmente nos faltan las API Keys, quedando pendientes de la decisión de los profesores.
 
 ## Decisiones tomadas y tareas realizadas
-1. Creamos una rama "develop" para empezar a editar la documentación
-2. Hacer Kanban
+1. Se decide y crea una rama "develop" para empezar a editar la documentación
+2. Comenzamos con el uso activo del Kamban
+3. Se presenta la alternativa del uso de un proyecto del año anterior como base.
 
-## Tareas
+## Tareas propuestas
 
