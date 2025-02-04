@@ -7,6 +7,7 @@
 
 ## Decisiones tomadas y tareas realizadas
 1. Creamos una rama "develop" para empezar a editar la documentación
+1. Hacer Kanban
 
 ## Tareas
 
