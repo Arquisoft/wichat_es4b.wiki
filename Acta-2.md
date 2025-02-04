@@ -1,4 +1,7 @@
 # Acta 28-01-2025
+## Antecedente importante 
+El Alumno Ángel Luis causa baja oficial del equipo al haber aprobado la asignatura.
+
 ## Participantes
 * Alfredo Jirout Cid -- UO288443
 * Nicolas Guerbartchouk Pérez -- UO293912
