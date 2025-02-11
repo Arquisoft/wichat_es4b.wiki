@@ -19,7 +19,7 @@ Hora del acta: 13:40
 ## Decisiones tomadas
 * Finalmente se ha decidido usar el proyecto (https://github.com/Arquisoft/wichat_es4b/issues/1) como base. Debido a su mayor familiaridad con un sistema basado en JAVA con el que ya hemos trabajado, también nos facilita el desarrollo inicial de la aplicación.
 * Utilizar Pull Requests para las nuevas features.
-* Se propone el sistema definitivo de uso de Git gitFlow junto a Pull Requests.
+* Se estima el sistema para uso del Git definido en: https://github.com/Arquisoft/wichat_es4b/issues/5.
 
 ## Tareas propuestas
 * Continuar con el desarrollo de la documentación.
