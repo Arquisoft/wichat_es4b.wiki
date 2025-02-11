@@ -8,7 +8,7 @@ Hora del acta: 13:40
 * Manuel García Baldó -- UO295497
 
 ### Acciones realizadas en clase:
-https://github.com/Arquisoft/wiq_es04b
+* [Finalmente hemos escogido usar un proyecto del año pasado como base](https://github.com/Arquisoft/wichat_es4b/issues/1). 
 
 ## Decisiones tomadas y tareas realizadas
 
