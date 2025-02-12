@@ -14,7 +14,7 @@ Hora del acta: 13:40
 * Presentación y votación del siguiente proyecto como base: (https://github.com/Arquisoft/wichat_es4b/issues/1).
 * Presentación del despliegue de la aplicación base proporcionada en la asignatura.
 * Despliegue inicial de la documentación en la web de github.
-* Se define el sistema definitivo de uso de Git.
+* [Se define el sistema definitivo de uso de Git](https://github.com/Arquisoft/wichat_es4b/issues/5).
 
 ## Decisiones tomadas
 * Finalmente se ha decidido usar el proyecto (https://github.com/Arquisoft/wichat_es4b/issues/1) como base. Debido a su mayor familiaridad con un sistema basado en JAVA con el que ya hemos trabajado, también nos facilita el desarrollo inicial de la aplicación.
