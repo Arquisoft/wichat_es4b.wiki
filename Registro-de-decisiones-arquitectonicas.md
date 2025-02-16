@@ -27,4 +27,5 @@ Según la plantilla:
 
 ## Anotaciones
 * Salvo que se indique lo contrario todos los participantes han participado en la toma de decisiones.
-* El registro de decisiones arquitectónicas se introducirá en la documentación: https://arquisoft.github.io/wichat_es4b/#section-design-decisions
+* El registro de decisiones arquitectónicas se introducirá en la documentación de [GitHub Pages del proyecto] (https://arquisoft.github.io/wichat_es4b/#section-design-decisions)
+* Se establece la estructura para el registro arquitectónico. Las decisiones se documentarán en Issues con la etiqueta ADR, en la [Wiki del proyecto](https://github.com/Arquisoft/wichat_es4b/wiki/Registro-de-decisiones-arquitectonicas) y en la [documentación (Arq42 - Punto 9)](https://arquisoft.github.io/wichat_es4b/#section-design-decisions).
