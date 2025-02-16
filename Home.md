@@ -3,7 +3,7 @@ Esta es la Wiki del proyecto de Wichat, desarrollado por el grupo ES4b de la asi
 
 Se trata de un sistema software que tiene como objetivo el desarrollo de una aplicación web con diferentes servicios.
 
-## Grupo compuesto por:
+## Integrantes:
 
 * García Baldó, Manuel	[UO295497@uniovi.es]
 * Guerbartchouk Pérez, Nicolás	[UO293912@uniovi.es]
