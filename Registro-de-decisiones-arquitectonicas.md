@@ -7,12 +7,12 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 * Miguel Olamendi de Yaxte Alonso -- UO285022
 * Manuel García Baldó -- UO295497
 
-# Tabla de decisiones
+# Tabla de decisiones - Indice
 
-| ID  | Título | Estado | Fecha | Importancia | Enlace |
+| ID  | Título | Fecha | Importancia | Enlace |
 |-----|--------|--------|--------|-------------|--------|
-| 001 | Elección de base de datos | Aprobada | 2025-02-16 | Alta | [ADR-001](#adr-001) |
-| 002 | Arquitectura de microservicios | En revisión | 2025-02-18 | Alta | [ADR-002](#adr-002) |
+| 001 | Elección de base de datos | 2025-02-16 | Alta | [ADR-001](#adr-001) |
+| 002 | Arquitectura de microservicios | 2025-02-18 | Alta | [ADR-002](#adr-002) |
 
 # Registro de decisiones
 Según la plantilla:
@@ -24,3 +24,7 @@ Según la plantilla:
 **Justificación:** MongoDB ofrece flexibilidad en el esquema y un buen soporte para consultas complejas.  
 **Consecuencias:** Mayor facilidad de desarrollo, pero requiere una estrategia de indexación eficiente.  
 **Alternativas consideradas:** PostgreSQL, Neo4j.
+
+##Anotaciones
+* Salvo que se indique lo contrario todos los participantes han participado en la toma de decisiones.
+* El registro de decisiones arquitectónicas se introducirá en la documentación: https://arquisoft.github.io/wichat_es4b/#section-design-decisions
