@@ -11,14 +11,12 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 
 | ID  | Título | Fecha | Importancia | Enlace |
 |-----|--------|--------|-------------|--------|
-| 001 | Herencia del proyecto del año anterior | 11-02-2025 | Muy Alta | [ADR-001](#adr-001) |
-| 002 | Estrategia de ramificación Git Flow | 04-02-2025 | Media | [ADR-002](#adr-002) |
+| 001 | Herencia del proyecto del año anterior | 11-02-2025 | Muy Alta | [ADR-001](## ADR-001: Herencia del proyecto del año anterior) |
+| 002 | Estrategia de ramificación Git Flow | 04-02-2025 | Media | [ADR-002](## ADR-002: Estrategia de ramificación Git Flow) |
 
 # Registro de decisiones
 
-## Registro de decisiones
-
-### ADR-001: Herencia del proyecto del año anterior
+## ADR-001: Herencia del proyecto del año anterior
 **Fecha:** 11-02-2025  
 **Estado:** Aprobada  
 **Contexto:** Se consideraron varias opciones para iniciar el desarrollo del proyecto, incluyendo comenzar desde cero o reutilizar una base existente desarrollada por alumnos del año anterior.  
@@ -27,7 +25,7 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 **Consecuencias:** Se parte de una base funcional, pero se debe realizar una evaluación y refactorización del código existente para adaptarlo a los nuevos requerimientos.  
 **Alternativas consideradas:** Desarrollo desde cero, uso de otro proyecto base distinto.  
 
-### ADR-002: Estrategia de ramificación Git Flow
+## ADR-002: Estrategia de ramificación Git Flow
 **Fecha:** 04-02-2025  
 **Estado:** Aprobada  
 **Contexto:** Se necesita una estrategia de gestión de versiones eficiente y conocida para el desarrollo colaborativo.  
