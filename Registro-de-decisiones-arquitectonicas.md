@@ -16,10 +16,10 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 
 # Registro de decisiones
 Según la plantilla:
-## ADR-001: Elección de base de datos
-**Fecha:** 2025-02-16
-**Estado:** Aprobada
-**Contexto:** Se requiere una base de datos que permita manejar grandes volúmenes de datos y consultas flexibles.  
+## ADR-001: Elección de base de datos  
+**Fecha:** 2025-02-16  
+**Estado:** Aprobada  
+**Contexto:** Se requiere una base de datos que permita manejar grandes volúmenes de datos y consultas flexibles.    
 **Decisión:** Se elige MongoDB por su capacidad de escalar horizontalmente y su compatibilidad con el modelo de datos del proyecto.  
 **Justificación:** MongoDB ofrece flexibilidad en el esquema y un buen soporte para consultas complejas.  
 **Consecuencias:** Mayor facilidad de desarrollo, pero requiere una estrategia de indexación eficiente.  
