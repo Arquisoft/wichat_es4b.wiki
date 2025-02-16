@@ -10,9 +10,9 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 # Tabla de decisiones - Indice
 
 | ID  | Título | Fecha | Importancia | Enlace |
-|-----|--------|--------|--------|-------------|--------|
-| 001 | Elección de base de datos | 2025-02-16 | Alta | [ADR-001](#adr-001) |
-| 002 | Arquitectura de microservicios | 2025-02-18 | Alta | [ADR-002](#adr-002) |
+|-----|--------|--------|-------------|--------|
+| 001 | Elección de base de datos | 2025-02-16 | Alta | [ADR-001](##ADR-001) |
+| 002 | Arquitectura de microservicios | 2025-02-18 | Alta | [ADR-002](##ADR-002) |
 
 # Registro de decisiones
 Según la plantilla:
