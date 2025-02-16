@@ -25,6 +25,6 @@ Según la plantilla:
 **Consecuencias:** Mayor facilidad de desarrollo, pero requiere una estrategia de indexación eficiente.  
 **Alternativas consideradas:** PostgreSQL, Neo4j.
 
-##Anotaciones
+## Anotaciones
 * Salvo que se indique lo contrario todos los participantes han participado en la toma de decisiones.
 * El registro de decisiones arquitectónicas se introducirá en la documentación: https://arquisoft.github.io/wichat_es4b/#section-design-decisions
