@@ -31,8 +31,8 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 - **Estado:** Aprobada  
 - **Contexto:** Se necesita una estrategia de gestión de versiones eficiente y conocida para el desarrollo colaborativo.  
 - **Decisión:** Se adopta Git Flow como estrategia de ramificación, con una rama principal `develop` para la edición de documentación y desarrollo inicial.  
-- **Justificación:** Git Flow es un enfoque ampliamente reconocido que facilita el control de versiones y la integración continua. Además, el equipo está familiarizado con sistemas basados en Java, lo que facilita la adopción de esta estrategia.  
-- **Consecuencias:** Se mejora la organización del código, pero requiere disciplina en la gestión de ramas y pull requests. Se establece el uso de pull requests para integrar cambios, siguiendo la guía de uso de Git definida en [GitHub](https://github.com/Arquisoft/wichat_es4b/issues/5).  
+- **Justificación:** Git Flow es un enfoque ampliamente reconocido que facilita el control de versiones y la integración continua. 
+- **Consecuencias:** Se mejora la organización del código, pero requiere disciplina en la gestión de ramas.  
 - **Alternativas consideradas:** Trunk-based development, GitHub Flow.
 
 ## ADR-003: Sistema de Gestión de Base de Datos a usar  
@@ -42,7 +42,7 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 - **Decisión:** Se adopta MySQL como sistema de gestión de bases de datos del proyecto. En el entorno de desarrollo local, se usará HSQLDB para facilitar las pruebas y la configuración sin necesidad de un servidor de base de datos externo.
 - **Justificación:**  Se debe configurar correctamente la conexión a MySQL en producción y pruebas. El uso de HSQLDB en desarrollo puede requerir adaptaciones en migraciones de datos. Queda pendiente la implementación de estrategias de backup y recuperación.  
 - **Consecuencias:** Se debe configurar correctamente la conexión a MySQL en producción y pruebas. El uso de HSQLDB en desarrollo puede requerir adaptaciones en migraciones de datos. Se debe implementar la estrategia de backup y recuperación.  
-- **Alternativas consideradas:** MongoDb, HSQLDB, MariaDB, PostgreSQL, etc
+- **Alternativas consideradas:** MongoDb, MariaDB, PostgreSQL, etc
 
 ---
 
@@ -54,7 +54,7 @@ Según la plantilla:
 - **Decisión:** Se elige MongoDB por su capacidad de escalar horizontalmente y su compatibilidad con el modelo de datos del proyecto.  
 - **Justificación:** MongoDB ofrece flexibilidad en el esquema y un buen soporte para consultas complejas.  
 - **Consecuencias:** Mayor facilidad de desarrollo, pero requiere una estrategia de indexación eficiente.  
-- **Alternativas consideradas:** PostgreSQL, Neo4j.
+- **Alternativas consideradas:** PostgreSQL, MariaDB, MongoDB.
 
 ---
 
