@@ -29,8 +29,8 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 ## ADR-002: Estrategia de ramificación Git Flow
 - **Fecha:** 04-02-2025  
 - **Estado:** Aprobada  
-- **Contexto:** Se necesita una estrategia de gestión de versiones eficiente y conocida para el desarrollo colaborativo.  
-- **Decisión:** Se adopta Git Flow como estrategia de ramificación, con una rama principal `develop` para la edición de documentación y desarrollo inicial.  
+- **Contexto:** Se necesita una estrategia de gestión de ramas eficiente y conocida para el desarrollo colaborativo.  
+- **Decisión:** Se adopta Git Flow como estrategia de ramificación, con una rama principal `develop` que contiene las últimas características de la siguiente release.  
 - **Justificación:** Git Flow es un enfoque ampliamente reconocido que facilita el control de versiones y la integración continua. 
 - **Consecuencias:** Se mejora la organización del código, pero requiere disciplina en la gestión de ramas.  
 - **Alternativas consideradas:** Trunk-based development, GitHub Flow.
