@@ -32,7 +32,16 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 **Decisión:** Se adopta Git Flow como estrategia de ramificación, con una rama principal `develop` para la edición de documentación y desarrollo inicial.  
 **Justificación:** Git Flow es un enfoque ampliamente reconocido que facilita el control de versiones y la integración continua. Además, el equipo está familiarizado con sistemas basados en Java, lo que facilita la adopción de esta estrategia.  
 **Consecuencias:** Se mejora la organización del código, pero requiere disciplina en la gestión de ramas y pull requests. Se establece el uso de pull requests para integrar cambios, siguiendo la guía de uso de Git definida en [GitHub](https://github.com/Arquisoft/wichat_es4b/issues/5).  
-**Alternativas consideradas:** Trunk-based development, GitHub Flow.  
+**Alternativas consideradas:** Trunk-based development, GitHub Flow.
+
+## ADR-003: Base de datos a usar
+**Fecha:** 18-02-2025  
+**Estado:** Aprobada 
+**Contexto:** Tenemos la necesidad de concretar que sistema de gestión de bases de datos vamos a usar en el proyecto. 
+**Decisión:** Se adopta el sistema MySQL como sistema de gestión de bases de datos del proyecto, en este caso contemplamos el uso de HSQLDB en el desarrollo local de la aplicación.  
+**Justificación:**  
+**Consecuencias:** 
+**Alternativas consideradas:** MongoDb, HSQLDB, Oracle, etc
 
 ---
 
