@@ -14,7 +14,7 @@ Hora del acta: N/A
 * Configuración correcta de la codificación del proyecto.
 
 ## Acciones realizadas en clase y decisiones tomadas:
-* Se define la base de datos a usar. Se toma la decisión de tomar como referente la base de datos MySQL. Se incluye en el RDA.
+* Se define la base de datos a usar. Se toma la decisión de tomar como referente la base de datos MySQL. Se incluye en el ADR.
 * Se  nombre y logo del producto. Se vota el logo de la aplicación. Definiendo como logo el que se encuentra subido en el git.
 * Se corrigen aquellos fallos restantes encontrados en la documentación.
 * Se actualiza la política de Pull Request.
