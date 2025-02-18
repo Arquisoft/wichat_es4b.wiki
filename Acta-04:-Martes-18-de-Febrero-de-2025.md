@@ -25,3 +25,4 @@ N/A
 * Punto 9 de la arquitectura, desarrollo continuo, issue.
 * Problemas de codificación, issue relacionado, problemas de igual manera con las ñ - utf 8 ej. messages
 * Base de datos a usar: hsqldb, mongo etc
+* Logo de producto
