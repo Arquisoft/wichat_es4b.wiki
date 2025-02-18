@@ -23,4 +23,4 @@ Hora del acta: 14:05
 * Actualización de las dependencias del proyecto. Se ha comprobado que se están usando versiones antiguas, se procederá a la actualización de las mismas siempre que el proyecto no se rompa.
 * Definir los atributos de calidad del proyecto de manera colectiva.
 * Continuar con la documentación del proyecto.
-* Comenzar con el rediseño de la aplicación para adaptarlo a los requisitos solicitados.
+* Comenzar con el rediseño de la aplicación para adaptarlo a los requisitos solicitados. Se proponen la creación de prototipos.
