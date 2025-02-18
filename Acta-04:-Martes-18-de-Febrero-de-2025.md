@@ -15,12 +15,12 @@ Hora del acta: 14:05
 
 ## Acciones realizadas en clase y decisiones tomadas:
 * Se define la base de datos a usar. Se toma la decisión de tomar como referente la base de datos MySQL. Se incluye en el ADR.
-* Se  nombre y logo del producto. Se vota el logo de la aplicación. Definiendo como logo el que se encuentra subido en el git.
+* Se impone el logo del producto, disponible en la documentación.
 * Se corrigen aquellos fallos restantes encontrados en la documentación.
-* Se actualiza la política de Pull Request.
+* [Se actualiza la política de Pull Request](https://github.com/Arquisoft/wichat_es4b/issues/29).
 
 ## Tareas propuestas
-* Actualización de las dependencias del proyecto. Se ha comprobado que se están usando versiones antiguas, se procederá a la actualización de las mismas siempre que el proyecto no se rompa.
+* Actualización de las dependencias del proyecto. Se actualizarán cautelosamente para evitar problemas de seguridad.
 * Definir los atributos de calidad del proyecto de manera colectiva.
 * Continuar con la documentación del proyecto.
-* Comenzar con el rediseño de la aplicación para adaptarlo a los requisitos solicitados. Se proponen la creación de prototipos.
+* Comenzar con el rediseño de la aplicación para adaptarlo a los requisitos solicitados. Se propone la creación de prototipos.
