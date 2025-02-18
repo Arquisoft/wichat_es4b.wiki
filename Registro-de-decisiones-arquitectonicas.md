@@ -39,7 +39,7 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 - **Fecha:** 18-02-2025  
 - **Estado:** Aprobada  
 - **Contexto:** Tenemos la necesidad de concretar qué sistema de gestión de bases de datos vamos a usar en el proyecto. La base de datos debe ser capaz de manejar eficientemente la información relacionada con los usuarios, su historial de participación, la generación de preguntas y respuestas, y la integración con los servicios de la aplicación.  
-- **Decisión:** Se adopta MySQL como sistema de gestión de bases de datos del proyecto. En el entorno de desarrollo local, se usará HSQLDB para facilitar las pruebas y la configuración sin necesidad de un servidor de base de datos externo.
+- **Decisión:** Se adopta MySQL como sistema de gestión de bases de datos del proyecto. En el entorno de desarrollo local, se usará HSQLDB para facilitar las pruebas sin necesidad de configurar un sistema gestor de bases de datos.
 - **Justificación:**  Se debe configurar correctamente la conexión a MySQL en producción y pruebas. El uso de HSQLDB en desarrollo puede requerir adaptaciones en migraciones de datos. Queda pendiente la implementación de estrategias de backup y recuperación.  
 - **Consecuencias:** Se debe configurar correctamente la conexión a MySQL en producción y pruebas. El uso de HSQLDB en desarrollo puede requerir adaptaciones en migraciones de datos. Se debe implementar la estrategia de backup y recuperación.  
 - **Alternativas consideradas:** MongoDb, MariaDB, PostgreSQL, etc
