@@ -13,6 +13,7 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 |-----|--------|--------|-------------|--------|
 | 001 | Herencia del proyecto del año anterior | 11-02-2025 | Muy Alta | [ADR-001](#adr-001-herencia-del-proyecto-del-año-anterior) |
 | 002 | Estrategia de ramificación Git Flow | 04-02-2025 | Media | [ADR-002](#adr-002-estrategia-de-ramificación-git-flow) |
+| 003 | Sistema de Gestión de Base de Datos a usar | 18-02-2025 | Media | [ADR-003](#adr-003-estrategia-de-ramificación-git-flow) |
 
 # Registro de decisiones
 
@@ -34,14 +35,16 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 **Consecuencias:** Se mejora la organización del código, pero requiere disciplina en la gestión de ramas y pull requests. Se establece el uso de pull requests para integrar cambios, siguiendo la guía de uso de Git definida en [GitHub](https://github.com/Arquisoft/wichat_es4b/issues/5).  
 **Alternativas consideradas:** Trunk-based development, GitHub Flow.
 
-## ADR-003: Base de datos a usar
+## ADR-003: Sistema de Gestión de Base de Datos a usar
 **Fecha:** 18-02-2025  
 **Estado:** Aprobada 
-**Contexto:** Tenemos la necesidad de concretar que sistema de gestión de bases de datos vamos a usar en el proyecto. 
-**Decisión:** Se adopta el sistema MySQL como sistema de gestión de bases de datos del proyecto, en este caso contemplamos el uso de HSQLDB en el desarrollo local de la aplicación.  
-**Justificación:**  
-**Consecuencias:** 
-**Alternativas consideradas:** MongoDb, HSQLDB, Oracle, etc
+**Contexto:** Tenemos la necesidad de concretar qué sistema de gestión de bases de datos vamos a usar en el proyecto. La base de datos debe ser capaz de manejar eficientemente la información relacionada con los usuarios, su historial de participación, la generación de preguntas y respuestas, y la integración con los servicios de la aplicación.
+**Decisión:** Se adopta MySQL como sistema de gestión de bases de datos del proyecto. En el entorno de desarrollo local, se usará HSQLDB para facilitar las pruebas y la configuración sin necesidad de un servidor de base de datos externo.
+**Justificación:**  Se debe configurar correctamente la conexión a MySQL en producción y pruebas.
+Uso de HSQLDB en desarrollo puede requerir adaptaciones en migraciones de datos.
+Implementación de estrategias de backup y recuperación.
+**Consecuencias:** Se debe configurar correctamente la conexión a MySQL en producción y pruebas. El uso de HSQLDB en desarrollo puede requerir adaptaciones en migraciones de datos. Se debe implementar la estrategia de backup y recuperación.
+**Alternativas consideradas:** MongoDb, HSQLDB, Oracle, PostgreSQL, etc
 
 ---
 
