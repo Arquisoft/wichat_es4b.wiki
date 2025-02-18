@@ -13,7 +13,7 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 |-----|--------|--------|-------------|--------|
 | 001 | Herencia del proyecto del año anterior | 11-02-2025 | Muy Alta | [ADR-001](#adr-001-herencia-del-proyecto-del-año-anterior) |
 | 002 | Estrategia de ramificación Git Flow | 04-02-2025 | Media | [ADR-002](#adr-002-estrategia-de-ramificación-git-flow) |
-| 003 | Sistema de Gestión de Base de Datos a usar | 18-02-2025 | Media | [ADR-003](#adr-003-estrategia-de-ramificación-git-flow) |
+| 003 | Sistema de Gestión de Base de Datos a usar | 18-02-2025 | Media | [ADR-003](#adr-003-sistema-de-gesti%C3%B3n-de-base-de-datos-a-usar) |
 
 # Registro de decisiones
 
