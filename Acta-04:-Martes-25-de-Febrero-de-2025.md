@@ -1,0 +1,25 @@
+# Acta 25-02-2025
+Hora del acta: N/A
+
+## Participantes
+* Alfredo Jirout Cid -- UO288443
+* Nicolas Guerbartchouk Pérez -- UO293912
+* Miguel Olamendi de Yaxte Alonso -- UO285022
+* Manuel García Baldó -- UO295497
+
+## Acciones pendientes y realizadas desde la ultima clase:
+
+
+## Acciones realizadas en clase y decisiones tomadas:
+
+
+## Tareas propuestas
+
+
+## A tratar
+* COMPORTAMIENTO DE LAS ISSUES -> de las 47 creadas / 35 de miguel, y más de la mitad existen o se cierran sin uso, Como actuar
+* Autoría de las cosas, no asignarse a una issue salvo que participes de manera completa, posibilidad de no asignar nunca a todos los miembros por defecto para facilitar la autoría del proyecto.
+* Logo, si se desean presentar logos nuevos se valorará, no obstante el logo que permanece es el decidido por el grupo en el acta anterior
+* Que acepten el esquema definido de la pantalla principal -> Tiene implicaciones para definir la estructura del proyecto IMPORTANTE.
+* Definir los nuevos puntos de la documentación con los que debemos continuar´
+* Dicidir que api vamos a usar de accceso a  wikidata. se palntea la misma que se usa en el proyecto.
