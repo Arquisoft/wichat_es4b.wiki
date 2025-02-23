@@ -18,6 +18,7 @@ Hora del acta: N/A
 
 ## A tratar
 * COMPORTAMIENTO DE LAS ISSUES -> de las 47 creadas / 35 de miguel, y más de la mitad existen o se cierran sin uso, Como actuar
+* Ramas -> PARA QUÉ se crean y para que no - deberiamos de crear una para la documentación en si?, no tiene sentido crear una rama x cada punto de la docu, no habiamos quedado en que se hacia sobre develop? Postura a plantear, generalizar más, no crear issues y ramas como si fuesen gratis.
 * Autoría de las cosas, no asignarse a una issue salvo que participes de manera completa, posibilidad de no asignar nunca a todos los miembros por defecto para facilitar la autoría del proyecto.
 * Logo, si se desean presentar logos nuevos se valorará, no obstante el logo que permanece es el decidido por el grupo en el acta anterior
 * Que acepten el esquema definido de la pantalla principal -> Tiene implicaciones para definir la estructura del proyecto IMPORTANTE.
