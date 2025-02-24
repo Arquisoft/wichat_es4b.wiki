@@ -24,3 +24,4 @@ Hora del acta: N/A
 * Que acepten el esquema definido de la pantalla principal -> Tiene implicaciones para definir la estructura del proyecto IMPORTANTE.
 * Definir los nuevos puntos de la documentación con los que debemos continuar´
 * Dicidir que api vamos a usar de accceso a  wikidata. se palntea la misma que se usa en el proyecto.
+* Convenio de nombres de las ramas, y para que usarlas. Convenio de nombrado en distintos punto -> Documentación, rama doc0 EJ: doc10-11 ó doc-0 doc-10-11 , y de que parte heredan (develop, doumentacion, master, etc)
