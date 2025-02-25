@@ -18,18 +18,21 @@ En este caso no se cuenta con la presencia de Nicolas.
 * API de acceso a Wikidata – Decidir si usamos la misma API del proyecto o exploramos alternativas.
 * Esquema de la pantalla principal – Se ha planteado un esquema a definir, se propone a modificaciones, ya que impacta la estructura del proyecto.
 * Convenio de nombres y uso de ramas – Establecer nomenclatura para documentación y decidir de qué rama deben heredar, nombres concretos y como se ha de actuar en los merge/PR. Definir cuándo y para qué se crean, evitando la proliferación innecesaria.
-* Comportamiento , autoría y asignación de Issues – Regular la creación y cierre de issues para evitar descontrol, priorizando un uso eficiente. No asignarse a una issue sin participación alguna, pero sí, si se ha hecho una participaciónactiva. Evitar asignaciones automáticas a todos los miembros. Asignar la rama de trabajo
+* Comportamiento , autoría y asignación de Issues – Regular la creación y cierre de issues para evitar descontrol, priorizando un uso eficiente. No asignarse a una issue sin participación alguna, pero sí, si se ha hecho una participación activa. Evitar asignaciones automáticas a todos los miembros. Asignar la rama de trabajo
 
 ## Acciones realizadas en clase y decisiones tomadas:
 ### Puntos del día
-* Logo del proyecto – Se mantiene el logo decidido en el acta anterior. No sepresentan nuevas propuestas.
+* Logo del proyecto – Se mantiene el logo decidido en el acta anterior. No se han presentado nuevas propuestas.
 * Definición de los puntos de documentación a revisar – Se asigna la revisión del punto 3 y el punto 5 a Miguel.
 * API de acceso a Wikidata - Se decide mantener la API de acceso a WikiData, dejando la posibilidad de investigación a libertad de los miembros.
-* Esquema de la pantalla principal – Se ha planteado un esquema a definir, se propone a modificaciones, ya que impacta la estructura del proyecto.
-* Convenio de nombres y uso de ramas – Establecer nomenclatura para documentación y decidir de qué rama deben heredar, nombres concretos y como se ha de actuar en los merge/PR. Definir cuándo y para qué se crean, evitando la proliferación innecesaria.
-* Comportamiento , autoría y asignación de Issues – Regular la creación y cierre de issues para evitar descontrol, priorizando un uso eficiente. No asignarse a una issue sin participación alguna, pero sí, si se ha hecho una participaciónactiva. Evitar asignaciones automáticas a todos los miembros. Asignar la rama de trabajo
+* Esquema de la pantalla principal – Se acepta el esquema, quedando pendiente la decisión de Miguel.
+* Convenio de nombres y uso de ramas – No se pudo tratar el punto en clase.
+* Comportamiento , autoría y asignación de Issues – La mayoría del equipo acepto las medidas, pero no se pudo tratar.
 #### Ruegos y preguntas: 
-* Incluir los ADR del año pasado en nuestro proyecto.
+* Incluir los ADR del año pasado en nuestro proyecto. Se acepta, siempre y cuando se deje claro que es una mención de otro proyecto heredado.
 
 ## Tareas propuestas
+* Acabar la documentación.
+* Cerrar la estructura inicial y comenzar la descripción e implementación del sistema.
+* Continuar con las pruebas de despliegue, solución a los errores actuales del proyecto y desarrollo continuado.
  
