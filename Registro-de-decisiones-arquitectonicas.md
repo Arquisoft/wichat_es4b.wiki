@@ -23,7 +23,7 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 - **Contexto:** Se consideraron varias opciones para iniciar el desarrollo del proyecto, incluyendo comenzar desde cero o reutilizar una base existente desarrollada por alumnos del año anterior.  
 - **Decisión:** Se decidió heredar el proyecto del año anterior disponible en [GitHub](https://github.com/Arquisoft/wiq_es04b) como base para el desarrollo.  
 - **Justificación:** El equipo tiene mayor familiaridad con un sistema basado en Java, lo que facilita el desarrollo inicial. Además, se aprovecha código ya desarrollado y probado, reduciendo el tiempo de implementación.  
-- **Consecuencias:** Se parte de una base funcional, pero se debe realizar una evaluación y refactorización del código existente para adaptarlo a los nuevos requerimientos.  
+- **Consecuencias:** Se parte de una base funcional, pero se debe realizar una evaluación y refactorización del código existente para adaptarlo a los nuevos requerimientos.  **_POR CONSECUENCIA, SE HEREDAN TODAS LAS DECISIONES ARQUITECTONICAS DEFINIDAS EN DICHO PROYECTO, SALVO DECISIONES EXPLICITAS_**
 - **Alternativas consideradas:** Desarrollo desde cero, uso de otro proyecto base distinto.  
 
 ## ADR-002: Estrategia de ramificación Git Flow
@@ -60,5 +60,6 @@ Según la plantilla:
 
 ## Anotaciones
 * Salvo que se indique lo contrario todos los participantes han participado en la toma de decisiones.
+* Como se hereda de un proyecto ya hecho, se heredan todas las decisiones arquitectónicas, salvo aquellas que se mencionen aquí de manera explicita. [Definidas aquí]:(https://github.com/Arquisoft/wiq_es04b/wiki/Record-of-architectural-decisions)
 * El registro de decisiones arquitectónicas se introducirá en la documentación de GitHub Pages del proyecto [modelo Arq42 - Punto 9]: (https://arquisoft.github.io/wichat_es4b/#section-design-decisions)
 * Se establece la estructura para el registro arquitectónico. Las decisiones se documentarán en Issues con la etiqueta ADR (https://github.com/Arquisoft/wichat_es4b/issues?q=label%3AADR%20), en la Wiki del proyecto (aquí) y en la documentación del (Modelo Arq42 - Punto 9).
