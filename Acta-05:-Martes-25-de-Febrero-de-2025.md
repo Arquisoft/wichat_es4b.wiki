@@ -3,9 +3,10 @@ Hora del acta: 13:15
 
 ## Participantes
 * Alfredo Jirout Cid -- UO288443
-* Nicolas Guerbartchouk Pérez -- UO293912
 * Miguel Olamendi de Yaxte Alonso -- UO285022
 * Manuel García Baldó -- UO295497
+En este caso no se cuenta con la presencia de Nicolas.
+* Nicolas Guerbartchouk Pérez -- UO293912
 
 ## Acciones pendientes y realizadas desde la ultima clase:
 * En el estado actual de la documentación se han completado los puntos: 1-4 y 6-12. Es decir, solo falta el punto 6 y las revisiones de los puntos de la documentación.
