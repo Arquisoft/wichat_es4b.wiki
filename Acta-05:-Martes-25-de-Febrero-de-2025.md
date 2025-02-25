@@ -1,5 +1,5 @@
 # Acta 25-02-2025
-Hora del acta: N/A
+Hora del acta: 13:15
 
 ## Participantes
 * Alfredo Jirout Cid -- UO288443
@@ -8,20 +8,19 @@ Hora del acta: N/A
 * Manuel García Baldó -- UO295497
 
 ## Acciones pendientes y realizadas desde la ultima clase:
+* En el estado actual de la documentación se han completado los puntos: 1-4 y 6-12. Es decir, solo falta el punto 6 y las revisiones de los puntos de la documentación.
+* Como parte más importante de las acciones pendientes, es dejar claro los esquemas a seguir en múltiples aspectos definidos en el punto siguiente.
 
+### Puntos del día
+* Logo del proyecto – Se mantiene el logo decidido en el acta anterior; si se presentan nuevas propuestas, se valorarán.
+* Definición de los puntos de documentación a revisar – Identificar los puntos a realizar, revisar y modificar.
+* API de acceso a Wikidata – Decidir si usamos la misma API del proyecto o exploramos alternativas.
+* Esquema de la pantalla principal – Se ha planteado un esquema a definir, se propone a modificaciones, ya que impacta la estructura del proyecto.
+* Convenio de nombres y uso de ramas – Establecer nomenclatura para documentación y decidir de qué rama deben heredar, nombres concretos y como se ha de actuar en los merge/PR. Definir cuándo y para qué se crean, evitando la proliferación innecesaria.
+* Comportamiento , autoría y asignación de Issues – Regular la creación y cierre de issues para evitar descontrol, priorizando un uso eficiente. No asignarse a una issue sin participación alguna, pero sí, si se ha hecho una participaciónactiva. Evitar asignaciones automáticas a todos los miembros. Asignar la rama de trabajo
 
 ## Acciones realizadas en clase y decisiones tomadas:
 
 
 ## Tareas propuestas
-
-
-## A tratar
-* COMPORTAMIENTO DE LAS ISSUES -> de las 47 creadas / 35 de miguel, y más de la mitad existen o se cierran sin uso, Como actuar
-* Ramas -> PARA QUÉ se crean y para que no - deberiamos de crear una para la documentación en si?, no tiene sentido crear una rama x cada punto de la docu, no habiamos quedado en que se hacia sobre develop? Postura a plantear, generalizar más, no crear issues y ramas como si fuesen gratis.
-* Autoría de las cosas, no asignarse a una issue salvo que participes de manera completa, posibilidad de no asignar nunca a todos los miembros por defecto para facilitar la autoría del proyecto.
-* Logo, si se desean presentar logos nuevos se valorará, no obstante el logo que permanece es el decidido por el grupo en el acta anterior
-* Que acepten el esquema definido de la pantalla principal -> Tiene implicaciones para definir la estructura del proyecto IMPORTANTE.
-* Definir los nuevos puntos de la documentación con los que debemos continuar´
-* Dicidir que api vamos a usar de accceso a  wikidata. se palntea la misma que se usa en el proyecto.
-* Convenio de nombres de las ramas, y para que usarlas. Convenio de nombrado en distintos punto -> Documentación, rama doc0 EJ: doc10-11 ó doc-0 doc-10-11 , y de que parte heredan (develop, doumentacion, master, etc) Indicar en las issues que rama tienen asociada.
+ 
