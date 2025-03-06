@@ -16,6 +16,6 @@ Hora del acta: 13:20
 - Estimación tareas entre todos los miembros del equipo.
 - Unificación del equipo
 
-## Tareas propuestas´
+## Tareas propuestas
 
 * Revisar sonar cloud -> hemos eliminado sonar-project.properties
