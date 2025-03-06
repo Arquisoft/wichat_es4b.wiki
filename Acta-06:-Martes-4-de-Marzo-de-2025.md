@@ -18,4 +18,4 @@ Hora del acta: 13:20
 
 ## Tareas propuestas´
 
-* Revisar sonar cloud -> hemos eliminado sonar-project.properties https://github.com/Arquisoft/wichat_es4b/commit/1f09493de082768846b9c59c5afd529e63758b2c#diff-43ed9d31bea2a6d518d69836bcd1a8e6bd81bf4df96c4745792c220ca5aa549c
+* Revisar sonar cloud -> hemos eliminado sonar-project.properties
