@@ -44,6 +44,15 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 - **Consecuencias:** Se debe configurar correctamente la conexión a MySQL en producción y pruebas. Se debe implementar la estrategia de backup y recuperación.  
 - **Alternativas consideradas:** MongoDb, MariaDB, PostgreSQL, etc
 
+## ADR-004: LLM para generación de pistas
+- **Fecha:** 25-03-2025  
+- **Estado:** Aprobada 
+- **Contexto:** En nuestro juego de adivinar imágenes, necesitamos un sistema que genere pistas contextuales cuando los jugadores lo soliciten. Los profesores nos han proporcionado acceso gratuito a Empathy AI, un LLM con capacidad para entender el contexto de imágenes mediante descripciones textuales.
+- **Decisión:** Utilizaremos Empathy AI como motor de generación de pistas, usando las API keys académicas proporcionadas. El sistema enviará la descripción textual de la imagen al LLM y solicitará pistas.
+- **Justificación:**  La solución es gratuita y suficiente para nuestros requisitos básicos de generación de pistas simples. 
+- **Consecuencias:** Tendremos generación automática de pistas sin desarrollo complejo, pero limitada a las capacidades de Empathy AI.
+- **Alternativas consideradas:** Gemini, Mistral, Qwen.
+
 ---
 
 Según la plantilla:
