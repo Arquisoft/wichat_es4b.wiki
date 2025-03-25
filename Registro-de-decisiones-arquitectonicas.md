@@ -14,7 +14,7 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 | 001 | Herencia del proyecto del año anterior | 11-02-2025 | Muy Alta | [ADR-001](#adr-001-herencia-del-proyecto-del-año-anterior) |
 | 002 | Estrategia de ramificación Git Flow | 04-02-2025 | Media | [ADR-002](#adr-002-estrategia-de-ramificación-git-flow) |
 | 003 | Sistema de Gestión de Base de Datos a usar | 18-02-2025 | Media | [ADR-003](#adr-003-sistema-de-gesti%C3%B3n-de-base-de-datos-a-usar) |
-| 004 | LLM para generación de pistas | 25-03-2025 | Alta | [ADR-004](#adr-003-llm-generaci-gesti%C3%B3n-de-base-de-datos-a-usar) |
+| 004 | LLM para generación de pistas | 25-03-2025 | Alta | [ADR-004](#adr-004-llm-para-generaci%C3%B3n-de-pistas) |
 
 # Registro de decisiones
 
@@ -50,7 +50,7 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 - **Estado:** Aprobada 
 - **Contexto:** En nuestro juego de adivinar imágenes, necesitamos un sistema que genere pistas contextuales cuando los jugadores lo soliciten. Los profesores nos han proporcionado acceso gratuito a Empathy AI, un LLM con capacidad para entender el contexto de imágenes mediante descripciones textuales.
 - **Decisión:** Utilizaremos Empathy AI como motor de generación de pistas, usando las API keys académicas proporcionadas. El sistema enviará la descripción textual de la imagen al LLM y solicitará pistas.
-- **Justificación:**  La solución es gratuita y suficiente para nuestros requisitos básicos de generación de pistas simples. 
+- **Justificación:** La solución es gratuita y suficiente para nuestros requisitos básicos de generación de pistas simples. 
 - **Consecuencias:** Tendremos generación automática de pistas sin desarrollo complejo, pero limitada a las capacidades de Empathy AI.
 - **Alternativas consideradas:** Gemini, Mistral, Qwen.
 
