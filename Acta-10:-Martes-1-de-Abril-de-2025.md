@@ -17,8 +17,9 @@ Posibilidad de un test de carga
 ## Acciones pendientes y realizadas desde la ultima clase:
 
 ## Tareas propuestas
-* Solucionar completamente las pruebas de Selenium.
-* Gestión de la API.
+* Solucionar completamente las pruebas de integridad.
+* Realización de la API.
 * Mejorar el porcentaje de cobertura de código (implicaciones con la anterior).
 * Acabar con la funcionalidad del juego. Cambio de la estética de la aplicación en el apartado del juego.
 * Configuración del uso del LLM en la nube.
+* Test de carga.
