@@ -7,13 +7,7 @@ Hora del acta: 14:00
 * Manuel García Baldó -- UO295497
 * Nicolas Guerbartchouk Pérez -- UO293912
 
-### Anotación
-Debido al resto de obligaciones de la carrera, esta ultima semana el desarrollo de la aplicación ha sido ínfimo.
-
 ## Acciones pendientes y realizadas desde la ultima clase:
-* Se ha continuado con el desarrollo del frontend de la aplicación.
-* Se ha cambiado la funcionalidad y estética asociada al home, el perfil del usuario, las instrucciones y se agrega la edición Perfil del usuario.
-* Continuar con la configurar el juego y el llm para que cumpla con los requisitos
 
 ## Tareas propuestas
 * Solucionar completamente las pruebas de Selenium.
