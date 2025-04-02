@@ -1,4 +1,4 @@
-# Acta 25-03-2025
+# Acta 01-04-2025
 Hora del acta: 14:00
 
 ## Participantes
@@ -15,7 +15,7 @@ Posibilidad de un test de carga
 * Nicolas Guerbartchouk Pérez -- UO293912
 
 ## Acciones pendientes y realizadas desde la ultima clase:
-- En esta clase se ha realizado la tercera revisión, por lo que se toma como único requisito seguir puliendo la aplicaición y acometer las soluciones oportunas a los problemas encontrados.
+- En esta clase se ha realizado la tercera revisión, por lo que se toma como único requisito seguir puliendo la aplicación y acometer las soluciones oportunas a los problemas encontrados.
 
 ## Tareas propuestas
 * Solucionar completamente las pruebas de integridad.
