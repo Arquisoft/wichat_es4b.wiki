@@ -9,6 +9,7 @@ Hora del acta: 14:00
 
 ## Acciones pendientes y realizadas desde la ultima clase:
 - En esta clase se ha realizado la tercera revisión, por lo que se toma como único requisito seguir puliendo la aplicación y acometer las soluciones oportunas a los problemas encontrados.
+
 Tras la revisión nos proponen los siguientes puntos: Funcionalidad, Despliegue, Pruebas unitarias, Cobertura de código aceptable, Algún test de integración y la Posibilidad de un test de carga
 
 ## Tareas propuestas
