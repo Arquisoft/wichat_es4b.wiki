@@ -7,6 +7,32 @@ Hora del acta: 14:00
 * Manuel García Baldó -- UO295497
 * Nicolas Guerbartchouk Pérez -- UO293912
 
+## Antecedentes
+Se nos informa que la presentación del proyecto será la semana siguiente, por lo que esta reunión comienza viendo que requisitos iniciales nos solicitaban y que requisitos nos quedan actualmente pendiente.
+
+### Baremo de requisitos
+* Inicio de sesión y Registro -> Fallo del registro misteriosamente pendiente de corrección.
+* Internacionalización -> Realizada, queda pendiente actualizar los ficheros de idiomas en ultima instancia.
+* Apartados de Sobre nosotros y Autores hechos
+* Apartado de la API -> pendiente de finalizar
+* Modos de juego -> Pendiente de determinar
+    * Modo de imagen
+    * Modo multijugador
+    * Modo de pregunta caliente
+    * Modo multijugador - pregunta caliente
+
+Otros requisitos:
+* SonarQube -> pendiente de corregir la cobertura de código con más test, intentar incluir los test de integración en la cobertura.
+* Test unitarios -> Funcionando actualmente
+* Test de Integración -> 4 Funcionando / 1 Pendiente de corregir.
+* Test de Carga -> Pendientes de determinar
+* Despliegue de aplicación -> Corriendo
+* Documentación -> Pendiente de ultima revisión, incluir alguna decisión arquitectónica y las pruebas de carga.
+* Pendiente de revisar el repositorio, etiquetas, wiki, readme, PR, etc.
+
+# Presentación
+Si en verdad la presentación es la semana siguiente queda pendiente hacer la presentación.
+
 ## Tareas propuestas
 * Solucionar completamente las pruebas de integridad.
 * Realización de la API.
