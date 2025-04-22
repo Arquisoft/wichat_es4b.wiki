@@ -38,15 +38,14 @@ Si en verdad la presentación es la semana siguiente queda pendiente hacer la pr
 * Revisar el error con el modulo csrf en el Registro de usuarios
 * Modos de juego -> multijugador → Descartamos intentarlos, queda pendiente borrar sus enlaces y pendiente si borrar el código.
 * API -> Pendiente - información sobre usuarios y preguntas.
-* Cobertura de código en SonarQube -> Pendiente mejorar. 
-* Se debe intentar incluir los test de integración en la cobertura.
+* Cobertura de código en SonarQube -> Pendiente mejorar, intentar incluir los test de integración en la cobertura.
 * Test de integración -> 4 test funcionando, 1 test pendiente de corregir.
 * Test de carga -> Pendientes de realizar
 * Documentación
     * Revisión de la ultima versión
-    * Incluir alguna decisión arquitectónica
     * Añadir las pruebas de carga
     * Incluir un informe de pruebas
+    * Incluir decisión arquitectónica de IA
 * Repositorio
     * Etiquetas
     * Wiki
@@ -57,4 +56,4 @@ En el ultimo momento:
 * Actualizar los archivos de Internacionalización a su versión final.
 * Presentación -> Se debe preparar si la presentación es la semana siguiente.
 
-## Nicolas solicita cambiar el LLM a Geminai.
+## Nicolas solicita añadir el LLM de Gemini como alternativa para el usuario.
