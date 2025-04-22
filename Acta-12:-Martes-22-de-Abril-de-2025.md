@@ -17,9 +17,9 @@ Se nos informa que la presentación del proyecto será la semana siguiente, por 
 * Apartado de la API -> pendiente de finalizar :: info usuarios y preguntas. 
 * Modos de juego -> Pendiente de determinar --> REVISAR QUE CUMPLA CON LOS REQUISITOS
     * Modo de imagen
-    * Modo multijugador
+    * Modo multijugador -> Se decide no llevarlo a cabo
     * Modo de pregunta caliente
-    * Modo multijugador - pregunta caliente
+    * Modo multijugador - pregunta caliente -> Se decide no llevarlo a cabo
 * Ranking histórico de participación individual 
 
 Otros requisitos:
