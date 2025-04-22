@@ -34,7 +34,57 @@ Otros requisitos:
 # Presentación
 Si en verdad la presentación es la semana siguiente queda pendiente hacer la presentación.
 
-## Tareas propuestas
+## Tareas propuestas para la siguiente clase
+1. Funcionalidades de la Aplicación
+1.1. Registro de usuarios
+Pendiente corregir fallo misterioso que impide el registro.
+1.2. Modos de juego
+* Modo de imagen
+* Modo pregunta caliente
+* Modo multijugador → Descartado
+* Modo multijugador - pregunta caliente → Descartado
+
+1.3. Apartado de la API
+Pendiente finalizar la información sobre usuarios y preguntas.
+1.4. Ranking histórico de participación individual
+Pendiente cambiar los nombres en la navegación y revisar su funcionalidad.
+
+2. Internacionalización
+Pendiente actualizar los archivos en su versión final.
+
+3. Funcionalidades ya implementadas
+3.1. Inicio de sesión
+Implementado y funcionando.
+3.2. Apartado "Sobre nosotros"
+Hecho.
+3.3. Apartado "Autores"
+Hecho.
+
+4. Testing y Calidad
+4.1. Cobertura de SonarQube
+Pendiente mejorar la cobertura de código. Se debe intentar incluir los test de integración en la cobertura.
+4.2. Test de integración
+4 test funcionando, 1 test pendiente de corregir. -> Comprobar que suben cobertura.
+4.3. Test de carga
+Pendientes de realizar
+
+5. Despliegue y Documentación
+5.1. Documentación
+* Ultima revisión
+* Incluir alguna decisión arquitectónica
+* Añadir las pruebas de carga
+* Incluir un informe de pruebas
+5.2. Repositorio y mantenimiento
+* Etiquetas
+* Wiki
+* README
+* Pull Requests (PR)
+
+6. Presentación
+6.1. Preparación de la presentación final
+Pendiente. Se debe preparar si la presentación es la semana siguiente.
+
+
 * Solucionar completamente las pruebas de integridad.
 * Realización de la API.
 * Mejorar el porcentaje de cobertura de código (implicaciones con la anterior).
