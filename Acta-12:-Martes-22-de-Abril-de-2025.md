@@ -20,7 +20,7 @@ Se nos informa que la presentación del proyecto será la semana siguiente, por 
     * Modo multijugador -> Se decide no llevarlo a cabo
     * Modo de pregunta caliente
     * Modo multijugador - pregunta caliente -> Se decide no llevarlo a cabo
-* Ranking histórico de participación individual 
+* Ranking histórico de participación individual -> Queda pendiente cambiar en el nav los nombres y revisar su funcionalidad.
 
 Otros requisitos:
 * SonarQube -> pendiente de corregir la cobertura de código con más test, intentar incluir los test de integración en la cobertura.
