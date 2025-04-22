@@ -44,15 +44,15 @@ Si en verdad la presentación es la semana siguiente queda pendiente hacer la pr
 * Test de integración -> 4 test funcionando, 1 test pendiente de corregir.
 * Test de carga -> Pendientes de realizar
 * Documentación
- * Revisión de la ultima versión
- * Incluir alguna decisión arquitectónica
- * Añadir las pruebas de carga
- * Incluir un informe de pruebas
+    * Revisión de la ultima versión
+    * Incluir alguna decisión arquitectónica
+    * Añadir las pruebas de carga
+    * Incluir un informe de pruebas
 * Repositorio
- * Etiquetas
- * Wiki
- * README
- * Pull Requests (PR)
+    * Etiquetas
+    * Wiki
+    * README
+    * Pull Requests (PR)
 * Presentación -> Se debe preparar si la presentación es la semana siguiente.
 
 ## Nicolas solicita cambiar el LLM a Geminai.
