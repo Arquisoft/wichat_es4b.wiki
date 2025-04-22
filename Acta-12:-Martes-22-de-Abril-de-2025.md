@@ -14,12 +14,13 @@ Se nos informa que la presentación del proyecto será la semana siguiente, por 
 * Inicio de sesión y Registro -> Fallo del registro misteriosamente pendiente de corrección.
 * Internacionalización -> Realizada, queda pendiente actualizar los ficheros de idiomas en ultima instancia.
 * Apartados de Sobre nosotros y Autores hechos
-* Apartado de la API -> pendiente de finalizar
-* Modos de juego -> Pendiente de determinar
+* Apartado de la API -> pendiente de finalizar :: info usuarios y preguntas. 
+* Modos de juego -> Pendiente de determinar --> REVISAR QUE CUMPLA CON LOS REQUISITOS
     * Modo de imagen
     * Modo multijugador
     * Modo de pregunta caliente
     * Modo multijugador - pregunta caliente
+* Ranking histórico de participación individual 
 
 Otros requisitos:
 * SonarQube -> pendiente de corregir la cobertura de código con más test, intentar incluir los test de integración en la cobertura.
@@ -27,7 +28,7 @@ Otros requisitos:
 * Test de Integración -> 4 Funcionando / 1 Pendiente de corregir.
 * Test de Carga -> Pendientes de determinar
 * Despliegue de aplicación -> Corriendo
-* Documentación -> Pendiente de ultima revisión, incluir alguna decisión arquitectónica y las pruebas de carga.
+* Documentación -> Pendiente de ultima revisión, incluir alguna decisión arquitectónica y las pruebas de carga. AÑADIR UN INFORME DE PRUEBAS.
 * Pendiente de revisar el repositorio, etiquetas, wiki, readme, PR, etc.
 
 # Presentación
