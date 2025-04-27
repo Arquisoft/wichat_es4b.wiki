@@ -44,15 +44,14 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 - **Justificación:**  Se debe configurar correctamente la conexión a MySQL en producción y pruebas. Queda pendiente la implementación de estrategias de backup y recuperación.  
 - **Consecuencias:** Se debe configurar correctamente la conexión a MySQL en producción y pruebas. Se debe implementar la estrategia de backup y recuperación.  
 - **Alternativas consideradas:** MongoDb, MariaDB, PostgreSQL, etc
-
 ## ADR-004: LLM para generación de pistas
-- **Fecha:** 25-03-2025  
+- **Fecha:** 22-04-2025  
 - **Estado:** Aprobada 
-- **Contexto:** En nuestro juego de adivinar imágenes, necesitamos un sistema que genere pistas contextuales cuando los jugadores lo soliciten. Los profesores nos han proporcionado acceso gratuito a Empathy AI, un LLM con capacidad para entender el contexto de imágenes mediante descripciones textuales.
-- **Decisión:** Utilizaremos Empathy AI como motor de generación de pistas, usando las API keys académicas proporcionadas. El sistema enviará la descripción textual de la imagen al LLM y solicitará pistas.
-- **Justificación:** La solución es gratuita y suficiente para nuestros requisitos básicos de generación de pistas simples. 
-- **Consecuencias:** Tendremos generación automática de pistas sin desarrollo complejo, pero limitada a las capacidades de Empathy AI.
-- **Alternativas consideradas:** Gemini, Mistral, Qwen.
+- **Contexto:** En nuestro juego de adivinar imágenes, necesitamos un sistema que genere pistas contextuales cuando los jugadores lo soliciten. Los profesores nos proporcionaron acceso a la API key de Empathy AI, y aunque estuvimos utilizando este LLM, no proporcionaba pistas de calidad suficiente para nuestras necesidades. 
+- **Decisión:** Utilizaremos Gemini como motor de generación de pistas, utilizando la API key que hemos obtenido. El sistema enviará la descripción textual de la imagen al LLM y solicitará pistas.
+- **Justificación:** La solución con Gemini ofrece una calidad de generación de pistas significativamente mejorada en comparación con Empathy AI, lo que enriquecerá la experiencia del usuario en el juego.
+- **Consecuencias:** Tendremos generación automática de pistas de alta calidad, mejorando la jugabilidad, pero seguiremos dependiendo de las capacidades de Gemini.
+- **Alternativas consideradas:** Empathy AI, Mistral, Qwen.
 
 ## Anotaciones
 * Salvo que se indique lo contrario todos los participantes han participado en la toma de decisiones.
