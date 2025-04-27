@@ -54,20 +54,6 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 - **Consecuencias:** Tendremos generación automática de pistas sin desarrollo complejo, pero limitada a las capacidades de Empathy AI.
 - **Alternativas consideradas:** Gemini, Mistral, Qwen.
 
----
-
-Según la plantilla:
-## ADR-XXX: Ejemplo  
-- **Fecha:** XX-XX-2025  
-- **Estado:** Aprobada | Propuesto | Reemplazado  
-- **Contexto:** Se requiere una base de datos que permita manejar grandes volúmenes de datos y consultas flexibles.    
-- **Decisión:** Se elige MongoDB por su capacidad de escalar horizontalmente y su compatibilidad con el modelo de datos del proyecto.  
-- **Justificación:** MongoDB ofrece flexibilidad en el esquema y un buen soporte para consultas complejas.  
-- **Consecuencias:** Mayor facilidad de desarrollo, pero requiere una estrategia de indexación eficiente.  
-- **Alternativas consideradas:** PostgreSQL, MariaDB, MongoDB.
-
----
-
 ## Anotaciones
 * Salvo que se indique lo contrario todos los participantes han participado en la toma de decisiones.
 * Como se hereda de un proyecto ya hecho, se heredan todas las decisiones arquitectónicas, salvo aquellas que se mencionen aquí de manera explicita. [Definidas aquí](https://github.com/Arquisoft/wiq_es04b/wiki/Record-of-architectural-decisions)
