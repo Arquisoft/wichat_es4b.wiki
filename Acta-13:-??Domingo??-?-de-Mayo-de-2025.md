@@ -12,3 +12,4 @@ Hora del acta: ?
 * Borrar ramas que no se usan
 * Revisar ficheros de idiomas ("Descubre la image" en español)
 * Pulir presentación
+* Grabar video prueba WICHAT
