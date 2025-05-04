@@ -11,3 +11,4 @@ Hora del acta: ?
 * Revisar documentación.
 * Borrar ramas que no se usan
 * Revisar ficheros de idiomas ("Descubre la image" en español)
+* Pulir presentación
