@@ -7,7 +7,7 @@ Hora del acta: ?
 * Manuel García Baldó -- UO295497
 * Nicolas Guerbartchouk Pérez -- UO293912
 
-## Tareas
+## Tareas a realizar
 * Revisar documentación.
 * Borrar ramas que no se usan
 * Revisar ficheros de idiomas ("Descubre la image" en español)
