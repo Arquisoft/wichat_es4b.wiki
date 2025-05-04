@@ -10,6 +10,6 @@ Hora del acta: ?
 ## Tareas a realizar
 * Revisar documentación.
 * Borrar ramas que no se usan
-* Revisar ficheros de idiomas ("Descubre la image" en español)
+* Revisar ficheros de idiomas
 * Pulir presentación
 * Grabar video prueba
