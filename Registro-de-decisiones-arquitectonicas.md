@@ -12,9 +12,8 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 | ID  | Título | Fecha | Importancia | Enlace |
 |-----|--------|--------|-------------|--------|
 | 001 | Herencia del proyecto del año anterior | 11-02-2025 | Muy Alta | [ADR-001](#adr-001-herencia-del-proyecto-del-año-anterior) |
-| 002 | Estrategia de ramificación Git Flow | 04-02-2025 | Media | [ADR-002](#adr-002-estrategia-de-ramificación-git-flow) |
-| 003 | Sistema de Gestión de Base de Datos a usar | 18-02-2025 | Media | [ADR-003](#adr-003-sistema-de-gesti%C3%B3n-de-base-de-datos-a-usar) |
-| 004 | LLM para generación de pistas | 25-03-2025 | Media | [ADR-004](#adr-004-llm-para-generaci%C3%B3n-de-pistas) |
+| 002 | Sistema de Gestión de Base de Datos a usar | 18-02-2025 | Media | [ADR-002](#adr-002-sistema-de-gesti%C3%B3n-de-base-de-datos-a-usar) |
+| 004 | LLM para generación de pistas | 25-03-2025 | Media | [ADR-003](#adr-003-llm-para-generaci%C3%B3n-de-pistas) |
 
 # Registro de decisiones
 
@@ -27,16 +26,7 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 - **Consecuencias:** Se parte de una base funcional, pero se debe realizar una evaluación y refactorización del código existente para adaptarlo a los nuevos requerimientos.  **_POR CONSECUENCIA, SE HEREDAN TODAS LAS DECISIONES ARQUITECTONICAS DEFINIDAS EN DICHO PROYECTO, SALVO DECISIONES EXPLICITAS_**
 - **Alternativas consideradas:** Desarrollo desde cero, uso de otro proyecto base distinto.  
 
-## ADR-002: Estrategia de ramificación Git Flow
-- **Fecha:** 04-02-2025  
-- **Estado:** Aprobada  
-- **Contexto:** Se necesita una estrategia de gestión de ramas eficiente y conocida para el desarrollo colaborativo.  
-- **Decisión:** Se adopta Git Flow como estrategia de ramificación, con una rama principal `develop` que contiene las últimas características de la siguiente release.  
-- **Justificación:** Git Flow es un enfoque ampliamente reconocido que facilita el control de versiones y la integración continua. 
-- **Consecuencias:** Se mejora la organización del código, pero requiere disciplina en la gestión de ramas.  
-- **Alternativas consideradas:** Trunk-based development, GitHub Flow.
-
-## ADR-003: Sistema de Gestión de Base de Datos a usar  
+## ADR-002: Sistema de Gestión de Base de Datos a usar  
 - **Fecha:** 18-02-2025  
 - **Estado:** Aprobada  
 - **Contexto:** Tenemos la necesidad de concretar qué sistema de gestión de bases de datos vamos a usar en el proyecto. La base de datos debe ser capaz de manejar eficientemente la información relacionada con los usuarios, su historial de participación, la generación de preguntas y respuestas, y la integración con los servicios de la aplicación.  
@@ -44,7 +34,8 @@ Este documento recoge las decisiones arquitectónicas clave tomadas durante el d
 - **Justificación:**  Se debe configurar correctamente la conexión a MySQL en producción y pruebas. Queda pendiente la implementación de estrategias de backup y recuperación.  
 - **Consecuencias:** Se debe configurar correctamente la conexión a MySQL en producción y pruebas. Se debe implementar la estrategia de backup y recuperación.  
 - **Alternativas consideradas:** MongoDb, MariaDB, PostgreSQL, etc
-## ADR-004: LLM para generación de pistas
+
+## ADR-003: LLM para generación de pistas
 - **Fecha:** 22-04-2025  
 - **Estado:** Aprobada 
 - **Contexto:** En nuestro juego de adivinar imágenes, necesitamos un sistema que genere pistas contextuales cuando los jugadores lo soliciten. Los profesores nos proporcionaron acceso a la API key de Empathy AI, y aunque estuvimos utilizando este LLM, no proporcionaba pistas de calidad suficiente para nuestras necesidades. 
