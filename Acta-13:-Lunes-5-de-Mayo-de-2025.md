@@ -1,5 +1,5 @@
 # Acta 05-05-2025
-Hora del acta: ?
+Hora del acta: 16:10
 
 ## Participantes
 * Alfredo Jirout Cid -- UO288443
